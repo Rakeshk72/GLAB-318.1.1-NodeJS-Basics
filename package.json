@@ -1,0 +1,22 @@
+{
+  "name": "glab-318-1-1-nodejs-basics",
+  "version": "1.0.0",
+  "description": "A sample project demonstrating NodeJS, npm, nodemon, and basic HTTP server routes.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "keywords": [
+    "node",
+    "npm",
+    "http",
+    "server",
+    "routes"
+  ],
+  "author": "Rakesh Kumar",
+  "license": "ISC",
+  "devDependencies": {
+    "nodemon": "^3.1.0"
+  }
+}
